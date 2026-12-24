@@ -1,4 +1,4 @@
 {
-  "data": "{\"v\":1,\"issued\":1798142520868,\"mode\":\"paid\",\"freeUntil\":\"\",\"message\":\"\",\"contact\":\"https://direct.me/taher-montasser\",\"minVersion\":\"\",\"revoked\":[],\"blocked\":[]}",
-  "sig": "MEQCIFpeEFc3NyDgiH1UtkHxNslzeFAkccwgwrp88fb98YtIAiB4kUk8BhQPPbqpU2HY4lm1BmE9FaNmGBALZc7aX0q7LA=="
+  "data": "{\"v\":1,\"issued\":1798143360719,\"mode\":\"paid\",\"freeUntil\":\"\",\"message\":\"\",\"contact\":\"https://direct.me/taher-montasser\",\"minVersion\":\"\",\"revoked\":[],\"blocked\":[]}",
+  "sig": "MEYCIQDaRili85l6PDUu9Z70CKVoDfFcfCoOotRLMZED/JEQ5AIhAJGTBGlZRXhI1fL3I2GCiO7hI8KbbIs3BhuEr7RMNsE2"
 }
