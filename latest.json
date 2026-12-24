@@ -1,6 +1,6 @@
 {
-  "version": "3.0.5",
-  "url": "https://raw.githubusercontent.com/tahermonte4/enp/main/releases/TekoO-3.0.5.zip",
-  "sha256": "e1239b45f562c12f91397a2336861efa8f0db96225e8948a9cf8e21019d09e14",
-  "notes": ""
+  "version": "3.0.6",
+  "url": "https://raw.githubusercontent.com/tahermonte4/enp/main/releases/TekoO-3.0.6.zip",
+  "sha256": "33e137d2cedaadc2f985444b0805a0748d30738551b8dfe4e48dc14cac1e9867",
+  "notes": "إضافة تكبير وتصغير الخط"
 }
